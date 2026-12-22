@@ -11,6 +11,7 @@ and complexity. The goal is consistency: one problem, every day, no skipped days
 | --- | ---- | ------- | ---------- | -------- |
 | 1 | 2026-12-20 | [2104. Sum of Subarray Ranges](https://leetcode.com/problems/sum-of-subarray-ranges/) | Medium | [Day-001](Day-001/) |
 | 2 | 2026-12-21 | [15. 3Sum](https://leetcode.com/problems/3sum/) | Medium | [Day-002](Day-002/) |
+| 3 | 2026-12-22 | [3545. Minimum Deletions for At Most K Distinct Characters](https://leetcode.com/problems/minimum-deletions-for-at-most-k-distinct-characters/) | Easy | [Day-003](Day-003/) |
 
 ## Rules I am following
 
