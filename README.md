@@ -13,6 +13,7 @@ and complexity. The goal is consistency: one problem, every day, no skipped days
 | 2 | 2026-12-21 | [15. 3Sum](https://leetcode.com/problems/3sum/) | Medium | [Day-002](Day-002/) |
 | 3 | 2026-12-22 | [3545. Minimum Deletions for At Most K Distinct Characters](https://leetcode.com/problems/minimum-deletions-for-at-most-k-distinct-characters/) | Easy | [Day-003](Day-003/) |
 | 4 | 2026-12-23 | [74. Search a 2D Matrix](https://leetcode.com/problems/search-a-2d-matrix/) | Medium | [Day-004](Day-004/) |
+| 5 | 2026-12-24 | [319. Bulb Switcher](https://leetcode.com/problems/bulb-switcher/) | Medium | [Day-005](Day-005/) |
 
 ## Rules I am following
 
