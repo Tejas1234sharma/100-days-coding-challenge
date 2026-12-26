@@ -15,6 +15,7 @@ and complexity. The goal is consistency: one problem, every day, no skipped days
 | 4 | 2026-12-23 | [74. Search a 2D Matrix](https://leetcode.com/problems/search-a-2d-matrix/) | Medium | [Day-004](Day-004/) |
 | 5 | 2026-12-24 | [319. Bulb Switcher](https://leetcode.com/problems/bulb-switcher/) | Medium | [Day-005](Day-005/) |
 | 6 | 2026-12-25 | [672. Bulb Switcher II](https://leetcode.com/problems/bulb-switcher-ii/) | Medium | [Day-006](Day-006/) |
+| 7 | 2026-12-26 | [3842. Toggle Light Bulbs](https://leetcode.com/problems/toggle-light-bulbs/) | Easy | [Day-007](Day-007/) |
 
 ## Rules I am following
 
