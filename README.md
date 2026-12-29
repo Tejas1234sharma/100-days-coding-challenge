@@ -18,6 +18,7 @@ and complexity. The goal is consistency: one problem, every day, no skipped days
 | 7 | 2026-12-26 | [3842. Toggle Light Bulbs](https://leetcode.com/problems/toggle-light-bulbs/) | Easy | [Day-007](Day-007/) |
 | 8 | 2026-12-27 | [3894. Traffic Signal Color](https://leetcode.com/problems/traffic-signal-color/) | Easy | [Day-008](Day-008/) |
 | 9 | 2026-12-28 | [3964. Minimum Lights to Illuminate a Road](https://leetcode.com/problems/minimum-lights-to-illuminate-a-road/) | Medium | [Day-009](Day-009/) |
+| 10 | 2026-12-29 | [102. Binary Tree Level Order Traversal](https://leetcode.com/problems/binary-tree-level-order-traversal/) | Medium | [Day-010](Day-010/) |
 
 ## Rules I am following
 
