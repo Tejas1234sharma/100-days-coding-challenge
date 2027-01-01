@@ -21,6 +21,7 @@ and complexity. The goal is consistency: one problem, every day, no skipped days
 | 10 | 2026-12-29 | [102. Binary Tree Level Order Traversal](https://leetcode.com/problems/binary-tree-level-order-traversal/) | Medium | [Day-010](Day-010/) |
 | 11 | 2026-12-30 | [155. Min Stack](https://leetcode.com/problems/min-stack/) | Medium | [Day-011](Day-011/) |
 | 12 | 2026-12-31 | [1791. Find Center of Star Graph](https://leetcode.com/problems/find-center-of-star-graph/) | Easy | [Day-012](Day-012/) |
+| 13 | 2027-01-01 | [3. Longest Substring Without Repeating Characters](https://leetcode.com/problems/longest-substring-without-repeating-characters/) | Medium | [Day-013](Day-013/) |
 
 ## Rules I am following
 
