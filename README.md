@@ -22,6 +22,7 @@ and complexity. The goal is consistency: one problem, every day, no skipped days
 | 11 | 2026-12-30 | [155. Min Stack](https://leetcode.com/problems/min-stack/) | Medium | [Day-011](Day-011/) |
 | 12 | 2026-12-31 | [1791. Find Center of Star Graph](https://leetcode.com/problems/find-center-of-star-graph/) | Easy | [Day-012](Day-012/) |
 | 13 | 2027-01-01 | [3. Longest Substring Without Repeating Characters](https://leetcode.com/problems/longest-substring-without-repeating-characters/) | Medium | [Day-013](Day-013/) |
+| 14 | 2027-01-02 | [1796. Second Largest Digit in a String](https://leetcode.com/problems/second-largest-digit-in-a-string/) | Easy | [Day-014](Day-014/) |
 
 ## Rules I am following
 
